@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="shared_cache" path="/" />
+    <files-path name="downloaded_artifacts" path="artifacts/" />
+    <files-path name="downloaded_zips" path="archives/" />
+    <external-cache-path name="external_cache" path="/" />
+</paths>

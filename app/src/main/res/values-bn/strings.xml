@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">GitGlass</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_repos">রিপো</string>
+    <string name="nav_actions">অ্যাকশনস</string>
+    <string name="nav_inbox">ইনবক্স</string>
+    <string name="nav_profile">প্রোফাইল</string>
+    <string name="shortcut_inbox">ইনবক্স</string>
+    <string name="shortcut_explore">এক্সপ্লোর</string>
+    <string name="shortcut_actions">অ্যাকশনস</string>
+    <string name="shortcut_new_gist">নতুন গিস্ট</string>
+    <string name="widget_status_label">গিটগ্লাস স্ট্যাটাস</string>
+    <string name="widget_status_desc">অপঠিত নোটিফিকেশন, কন্ট্রিবিউশন এবং সর্বশেষ অ্যাকশনস রান দেখায়</string>
+    <string name="auth_title">গিটহাবে সাইন ইন করুন</string>
+    <string name="auth_subtitle">পার্সোনাল অ্যাক্সেস টোকেন বা OAuth ডিভাইস ফ্লো দিয়ে যুক্ত হোন</string>
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_appearance">অ্যাপিয়ারেন্স</string>
+    <string name="settings_code">কোড ও এডিটর</string>
+    <string name="settings_notifications">নোটিফিকেশন ও সিঙ্ক</string>
+    <string name="settings_security">সিকিউরিটি ও লক</string>
+    <string name="settings_storage">স্টোরেজ ও ক্যাশ</string>
+    <string name="settings_accounts">অ্যাকাউন্ট ও রেট লিমিট</string>
+    <string name="settings_about">গিটগ্লাস সম্পর্কে</string>
+</resources>

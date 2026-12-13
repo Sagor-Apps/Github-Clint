@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">GitGlass</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_repos">Repos</string>
+    <string name="nav_actions">Actions</string>
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_profile">Profile</string>
+    <string name="shortcut_inbox">Inbox</string>
+    <string name="shortcut_explore">Explore</string>
+    <string name="shortcut_actions">Actions</string>
+    <string name="shortcut_new_gist">New Gist</string>
+    <string name="widget_status_label">GitGlass Status</string>
+    <string name="widget_status_desc">Shows unread notifications, contributions, and latest GitHub Actions run</string>
+    <string name="auth_title">Sign in to GitHub</string>
+    <string name="auth_subtitle">Connect your account with a Personal Access Token or OAuth Device Flow</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_code">Code &amp; Editor</string>
+    <string name="settings_notifications">Notifications &amp; Sync</string>
+    <string name="settings_security">Security &amp; Lock</string>
+    <string name="settings_storage">Storage &amp; Cache</string>
+    <string name="settings_accounts">Accounts &amp; Rate Limit</string>
+    <string name="settings_about">About GitGlass</string>
+</resources>

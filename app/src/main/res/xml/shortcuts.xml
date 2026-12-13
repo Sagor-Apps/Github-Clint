@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="inbox"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher_round"
+        android:shortcutShortLabel="@string/shortcut_inbox"
+        android:shortcutLongLabel="@string/shortcut_inbox">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="gitglass://inbox"
+            android:targetPackage="com.aistudio.gitglass.x9k4m"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="explore"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher_round"
+        android:shortcutShortLabel="@string/shortcut_explore"
+        android:shortcutLongLabel="@string/shortcut_explore">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="gitglass://explore"
+            android:targetPackage="com.aistudio.gitglass.x9k4m"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="actions"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher_round"
+        android:shortcutShortLabel="@string/shortcut_actions"
+        android:shortcutLongLabel="@string/shortcut_actions">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="gitglass://actions"
+            android:targetPackage="com.aistudio.gitglass.x9k4m"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="new_gist"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher_round"
+        android:shortcutShortLabel="@string/shortcut_new_gist"
+        android:shortcutLongLabel="@string/shortcut_new_gist">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="gitglass://gists/new"
+            android:targetPackage="com.aistudio.gitglass.x9k4m"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+</shortcuts>

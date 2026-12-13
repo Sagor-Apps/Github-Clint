@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glass_splash_bg">#06080F</color>
+    <color name="glass_accent_blue">#3D7BFF</color>
+    <color name="glass_accent_violet">#8B5CF6</color>
+</resources>
