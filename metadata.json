@@ -1,6 +1,6 @@
 {
-  "name": "GitGlass",
-  "description": "Flagship native Android GitHub client with Liquid Glass UI, full code browser and editor, GitHub Actions runner, PR diff reviews, Issues, Inbox, Gists, and Discussions.",
+  "name": "Gitx",
+  "description": "Flagship native Android GitHub client with Liquid Glass UI, offline repositories, full code browser and editor, GitHub Actions runner, PR diff reviews, Issues, Inbox, Gists, and Discussions.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

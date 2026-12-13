@@ -8,9 +8,9 @@
         android:shortcutLongLabel="@string/shortcut_inbox">
         <intent
             android:action="android.intent.action.VIEW"
-            android:data="gitglass://inbox"
-            android:targetPackage="com.aistudio.gitglass.x9k4m"
-            android:targetClass="com.example.MainActivity" />
+            android:data="gitx://inbox"
+            android:targetPackage="dev.sagor.gitx"
+            android:targetClass="dev.sagor.gitx.MainActivity" />
     </shortcut>
     <shortcut
         android:shortcutId="explore"
@@ -20,9 +20,9 @@
         android:shortcutLongLabel="@string/shortcut_explore">
         <intent
             android:action="android.intent.action.VIEW"
-            android:data="gitglass://explore"
-            android:targetPackage="com.aistudio.gitglass.x9k4m"
-            android:targetClass="com.example.MainActivity" />
+            android:data="gitx://explore"
+            android:targetPackage="dev.sagor.gitx"
+            android:targetClass="dev.sagor.gitx.MainActivity" />
     </shortcut>
     <shortcut
         android:shortcutId="actions"
@@ -32,9 +32,9 @@
         android:shortcutLongLabel="@string/shortcut_actions">
         <intent
             android:action="android.intent.action.VIEW"
-            android:data="gitglass://actions"
-            android:targetPackage="com.aistudio.gitglass.x9k4m"
-            android:targetClass="com.example.MainActivity" />
+            android:data="gitx://actions"
+            android:targetPackage="dev.sagor.gitx"
+            android:targetClass="dev.sagor.gitx.MainActivity" />
     </shortcut>
     <shortcut
         android:shortcutId="new_gist"
@@ -44,8 +44,8 @@
         android:shortcutLongLabel="@string/shortcut_new_gist">
         <intent
             android:action="android.intent.action.VIEW"
-            android:data="gitglass://gists/new"
-            android:targetPackage="com.aistudio.gitglass.x9k4m"
-            android:targetClass="com.example.MainActivity" />
+            android:data="gitx://gists/new"
+            android:targetPackage="dev.sagor.gitx"
+            android:targetClass="dev.sagor.gitx.MainActivity" />
     </shortcut>
 </shortcuts>

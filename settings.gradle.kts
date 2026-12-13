@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "GitGlass"
+rootProject.name = "Gitx"
 
 include(":app")

@@ -5,15 +5,15 @@
 # Kotlinx Serialization
 -keepattributes *Annotation*, InnerClasses
 -dontnote kotlinx.serialization.SerializationKt
--keep,includedescriptorclasses class com.example.data.remote.dto.**$$serializer { *; }
--keepclassmembers class com.example.data.remote.dto.** {
+-keep,includedescriptorclasses class dev.sagor.gitx.data.remote.dto.**$$serializer { *; }
+-keepclassmembers class dev.sagor.gitx.data.remote.dto.** {
     *** Companion;
 }
--keepclasseswithmembers class com.example.data.remote.dto.** {
+-keepclasseswithmembers class dev.sagor.gitx.data.remote.dto.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
--keep,includedescriptorclasses class com.example.ui.navigation.**$$serializer { *; }
--keepclassmembers class com.example.ui.navigation.** {
+-keep,includedescriptorclasses class dev.sagor.gitx.ui.navigation.**$$serializer { *; }
+-keepclassmembers class dev.sagor.gitx.ui.navigation.** {
     *** Companion;
 }
 
